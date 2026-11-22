@@ -21,18 +21,21 @@
 
 		<ScrollReveal delay={160}>
 			<p class="tagline">
-				cs + business student, product builder, ai enthusiast.
+				dual degree in business and computer science at ivey and western.
 			</p>
 		</ScrollReveal>
 
 		<ScrollReveal delay={240}>
 			<p class="intro">
-				hey there! i'm vishal, and i'm interested in ai, ml, web dev, design, among other topics. i love making things that are both functional and beautiful.
+				hey there! i'm vishal. i've owned backend systems, launched consumer products, and shipped everything from an iOS app to open-source tools.
 			</p>
 		</ScrollReveal>
 
 		<ScrollReveal delay={320}>
 			<div class="links">
+				<a href="/experience" class="link">
+					<span class="link-arrow">&rarr;</span>experience
+				</a>
 				<a href="/projects" class="link">
 					<span class="link-arrow">&rarr;</span>projects
 				</a>
@@ -51,8 +54,8 @@
 			<div class="status-block">
 				<span class="label">status</span>
 				<p class="status-text">
-					building <a href="/projects" class="inline-link">StuCo</a> &mdash;
-					an AI-powered scheduling app for students.
+					building <a href="/projects/stuco" class="inline-link">StuCo</a> &mdash;
+					an AI-powered scheduling app for students. co-founder at Saku's Kitchen.
 				</p>
 			</div>
 		</ScrollReveal>

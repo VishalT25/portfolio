@@ -4,7 +4,7 @@
 	let emailCopied = $state(false);
 
 	async function copyEmail() {
-		await navigator.clipboard.writeText('vthamara@uwo.ca');
+		await navigator.clipboard.writeText('vthamaraimanalan.hba2028@ivey.ca');
 		emailCopied = true;
 		setTimeout(() => (emailCopied = false), 1200);
 	}
@@ -19,7 +19,6 @@
 
 	<ScrollReveal>
 		<h1>contact</h1>
-		<p class="subtitle">Interested in working together? Reach out.</p>
 	</ScrollReveal>
 
 	<div class="links-section">
@@ -39,8 +38,8 @@
 							</svg>
 						{/if}
 					</button>
-					<a href="mailto:vthamara@uwo.ca" class="contact-link">
-						vthamara@uwo.ca
+					<a href="mailto:vthamaraimanalan.hba2028@ivey.ca" class="contact-link">
+						vthamaraimanalan.hba2028@ivey.ca
 					</a>
 				</div>
 			</div>
@@ -85,11 +84,6 @@
 
 	h1 {
 		margin: 2rem 0 0.75rem;
-	}
-
-	.subtitle {
-		color: var(--txt-2);
-		margin-bottom: 3rem;
 	}
 
 	/* --- Back link --- */

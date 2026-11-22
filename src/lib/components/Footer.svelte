@@ -7,7 +7,7 @@
 	let emailCopied = $state(false);
 
 	async function copyEmail() {
-		await navigator.clipboard.writeText('vthamara@uwo.ca');
+		await navigator.clipboard.writeText('vthamaraimanalan.hba2028@ivey.ca');
 		emailCopied = true;
 		setTimeout(() => (emailCopied = false), 1200);
 	}
@@ -35,7 +35,7 @@
 						</svg>
 					{/if}
 				</button>
-				<a href="mailto:vthamara@uwo.ca" class="social">
+				<a href="mailto:vthamaraimanalan.hba2028@ivey.ca" class="social">
 					email<span class="arrow"> &nearr;</span>
 				</a>
 			</div>

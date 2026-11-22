@@ -2,11 +2,11 @@
 	import ScrollReveal from '$lib/components/ScrollReveal.svelte';
 
 	const techStack = {
-		primary: ['Python', 'TypeScript', 'Java', 'JavaScript'],
-		frameworks: ['React.js', 'FastAPI', 'SvelteKit'],
-		tools: ['Git', 'Docker', 'AWS', 'MongoDB', 'Supabase'],
+		primary: ['Python', 'TypeScript', 'Java', 'JavaScript', 'Swift', 'SQL'],
+		frameworks: ['React', 'SvelteKit', 'Next.js', 'Rails', 'Pandas'],
+		tools: ['Git', 'Docker', 'AWS', 'BigQuery', 'Airflow', 'PostgreSQL', 'MongoDB', 'Supabase'],
 		familiar: [
-			'Go', 'Rust', 'Swift', 'C', 'Jenkins', 'Selenium',
+			'Go', 'Rust', 'C', 'FastAPI', 'Jenkins', 'Selenium',
 			'Kubernetes', 'Cassandra', 'Ansible', 'GraphQL', 'Spring'
 		]
 	};
@@ -45,12 +45,12 @@
 					height="56"
 				/>
 				<div class="edu-main">
-					<h2>Western University</h2>
-					<p class="degree">B.S. Honours Computer Science</p>
+					<h2>Ivey Business School &amp; Western University</h2>
+					<p class="degree">HBA + Honours Computer Science (dual degree)</p>
 					<p class="meta">London, ON</p>
 				</div>
 				<div class="edu-side">
-					<p class="meta">Expected April 2029</p>
+					<p class="meta">Expected 2029</p>
 					<p class="gpa">3.9 GPA</p>
 				</div>
 			</div>
@@ -62,6 +62,7 @@
 			<div>
 				<span class="label">awards</span>
 				<ul class="list">
+					<li>HBA 1956 Award</li>
 					<li>Bennie and Shirley Bradshaw Award in Science</li>
 					<li>Laurene Paterson Estate Scholarship</li>
 					<li>Dean's Honours List</li>
@@ -71,10 +72,10 @@
 			<div>
 				<span class="label">coursework</span>
 				<ul class="list">
-					<li>Accounting & Business Analysis</li>
+					<li>Business Strategy</li>
+					<li>Analytics and AI</li>
+					<li>Finance &amp; Marketing</li>
 					<li>Machine Learning</li>
-					<li>Data Structures & Algorithms</li>
-					<li>Operating Systems</li>
 					<li>Software Engineering</li>
 				</ul>
 			</div>
