@@ -44,6 +44,27 @@ export const projects: Project[] = [
 		logo: '/images/stuco-logo.svg'
 	},
 	{
+		slug: 'stbx',
+		title: 'STBX',
+		timeline: 'Dec. 2026',
+		type: 'Open source · Desktop app',
+		stack: ['Tauri v2', 'TypeScript', 'Hls.js', 'WebKit', 'WebView2'],
+		image: '/images/projects/stbx.jpg',
+		summary:
+			'A free, native Stalker and Ministra IPTV player for macOS, Windows and Linux, with 4K playback, search, EPG and AirPlay.',
+		description: [
+			'STBX is an IPTV player without the clutter. It emulates a virtual Infomir MAG250/254 set-top box (MAC authentication, token negotiation, instant stream resolution) so it works with Stalker and Ministra portals, with no ads, paywalls or accounts.',
+			'Built on Tauri v2 using each platform’s own web engine instead of bundling Electron: WebKit on macOS with AirPlay, WebView2 with Hls.js on Windows, and WebKitGTK with GStreamer on Linux. Hardware-accelerated HEVC/H.264 playback handles up to 4K.',
+			'Press / anywhere to search live channels, movies and multi-season series. Also includes an interactive program guide, subtitles, Ambilight backlighting and keyboard-first control. Packaged as a DMG, MSI/EXE, AppImage and DEB through GitHub Releases under the MIT license.'
+		],
+		insights: [
+			"Using each OS's native web engine kept the app small, but it meant playback had to be handled differently on every platform, from AirPlay on macOS to Hls.js on Windows and GStreamer on Linux.",
+			"A player gets used from the couch, so keyboard-first control and instant search mattered more than extra features."
+		],
+		github: 'https://github.com/VishalT25/STBX',
+		live: 'https://stbx.vercel.app'
+	},
+	{
 		slug: 'propscope',
 		title: 'Propscope',
 		timeline: 'Nov. 2026',
